@@ -3,3 +3,4 @@
 * [OkHttpClient Logging Configuration with Interceptors](https://www.stubbornjava.com/posts/okhttpclient-logging-configuration-with-interceptors) Couple concrete examples. 
 * [Android 8: Cleartext HTTP traffic not permitted](https://stackoverflow.com/questions/45940861/android-8-cleartext-http-traffic-not-permitted)
 * [Error message 'java.net.SocketException: socket failed: EACCES (Permission denied)'](https://stackoverflow.com/questions/11273197/error-message-java-net-socketexception-socket-failed-eacces-permission-denie)
+* [Retrofit - android.os.NetworkOnMainThreadException](https://stackoverflow.com/questions/35481990/retrofit-android-os-networkonmainthreadexception)
